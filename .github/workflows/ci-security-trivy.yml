@@ -2,6 +2,13 @@ name: "CI: Security Trivy"
 on:
   pull_request:
     branches: [main]
+
+# The reusable workflow asks for these. Repos that default GITHUB_TOKEN to
+# read-only fail at startup without this block.
+permissions:
+  contents: read
+  pull-requests: write
+
 jobs:
   trivy:
     uses: Coalfire-CF/Actions/.github/workflows/ci-security-trivy.yml@ed2f18b2b505b44086972d3a782a2820cc1c0fe4 # v1.7.4
