@@ -11,4 +11,4 @@ permissions:
 
 jobs:
   trivy:
-    uses: Coalfire-CF/Actions/.github/workflows/ci-security-trivy.yml@ed2f18b2b505b44086972d3a782a2820cc1c0fe4 # v1.7.4
+    uses: Coalfire-CF/Actions/.github/workflows/ci-security-trivy.yml@d3da485e6dd22b8485447732bd4ca0fc865df5fd # v1.8.0
